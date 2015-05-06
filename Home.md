@@ -11,7 +11,7 @@ Data.gg is a website that has been create to provide a single point of reference
 
 ## How to contribute
 
-Contributing to data.gg is just about being able to program in Ruby.  This website is all about the data and we need help to identify, collect and verify the data that gets published on the site.  To data we have very little data on the site that is automatically collected.
+Contributing to data.gg is not just about being able to program in Ruby.  This website is all about the data and we need help to identify, collect and verify the data that gets published on the site.  To data we have very little data on the site that is automatically collected.
 
 If you want to contribute to this site, please use the following guides:
 
