@@ -17,7 +17,7 @@ If you want to contribute to this site, please use the following guides:
 
 * Updating the wiki
 * [Updating data sources](Data-source-suggestions)
-* Building/testing data.gg on your own computer
+* [Building/testing data.gg on your own computer](Building)
 * ...
 
 ## Contributors
