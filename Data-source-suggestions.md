@@ -1,0 +1,6 @@
+Below are a suggestions for data that could be published on the site.  The following need sources to be identified, verified and then add to this project in the standard format for publishing.
+
+* GFSC Statistics
+* Tourism data
+* Channel Island Securities Exchange: [Statistics](http://www.cisx.com/content.php?pageid=304)
+* Guernsey Electricity: [Service Standards](http://www.electricity.gg/service-standards/), [Prices](http://www.electricity.gg/customer-information/tariffs/)
