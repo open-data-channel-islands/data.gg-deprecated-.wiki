@@ -5,3 +5,4 @@ Below are a suggestions for data that could be published on the site.  The follo
 * Channel Island Securities Exchange: [Statistics](http://www.cisx.com/content.php?pageid=304)
 * Guernsey Electricity: [Statistics](http://www.electricity.gg/about/annual-reports/), [Service Standards](http://www.electricity.gg/service-standards/), [Prices](http://www.electricity.gg/customer-information/tariffs/)
 * Guernsey Registry: [Statistics](http://www.guernseyregistry.com/article/6388/Register-Statistics)
+* Guernsey Water: [Annual Report](http://www.water.gg/about/resources), [Water Quality](http://www.water.gg/your-water/water-quality)
