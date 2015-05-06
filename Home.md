@@ -16,7 +16,7 @@ Contributing to data.gg is just about being able to program in Ruby.  This websi
 If you want to contribute to this site, please use the following guides:
 
 * Updating the wiki
-* Updating data source
+* [Updating data sources](Data-source-suggestions)
 * Building/testing data.gg on your own computer
 * ...
 
