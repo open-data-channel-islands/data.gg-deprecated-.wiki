@@ -1,6 +1,7 @@
 # Installing Ruby (and Rails)
 ## Versions
 Ruby: 2.2.0p0
+
 Rails: 4.2.1
 ## Windows
 Download and install [RubyInstaller](http://rubyinstaller.org/) to install Ruby on Windows.
