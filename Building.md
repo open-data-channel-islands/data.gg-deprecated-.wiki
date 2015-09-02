@@ -9,11 +9,13 @@ Rails: 4.2.1 (You don't need to install Rails manually, this is just an FYI. Bun
 Create a file in the config directory called application.yml. For guernsey do enter:
 
 place_code: "gg"
+
 place_url: "http://data.gg"
 
 and Jersey...
 
 place_code: "je"
+
 place_url: "http://data.je"
 
 ## Windows
