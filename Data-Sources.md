@@ -1,17 +1,15 @@
 ## Buses
-**Guernsey**
+**Guernsey**  
 Usually called 'Bus Passenger Figures (MMMM yyyy)'  
-http://www.gov.gg/PublicTransport
-**Jersey**
-
+http://www.gov.gg/PublicTransport  
+**Jersey**  
 ## Employment
-**Guernsey**
+**Guernsey**  
 Usually called 'Guernsey Labour Market Bulletin MMMM'  
 http://www.gov.gg/lmb
-**Jersey**
-
-## Houses
-**Guernsey**
+**Jersey**  
+## Houses  
+**Guernsey**  
 Usually called 'Guernsey Residential Property Prices Bulletin MMMM yyyy'. Also has proper data files called Supplementary.  
-http://www.gov.gg/property
-**Jersey**
+http://www.gov.gg/property  
+**Jersey**  
