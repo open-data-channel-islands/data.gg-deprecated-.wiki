@@ -43,7 +43,7 @@ Provided as part of Guernsey's electronic census system. Usually called 'Guernse
 www.gov.gg/population
 
 ## Sailings
-NOTE: All previous reports have been removed from Condors website. From 2015 onwards the report has a new format which is missing any significant detail and so we have not been updating this.
+NOTE: All previous reports have been removed from Condors website. From 2015 onwards the report has a new format which is missing any significant detail and so we have not been updating this.  
 http://www.condorferries.co.uk/performance/punctuality-reports.aspx
 
 ## Traffic
