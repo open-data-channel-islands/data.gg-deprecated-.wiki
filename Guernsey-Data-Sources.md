@@ -37,3 +37,25 @@ http://www.gov.gg/property
 ## Inflation
 Usually called 'Inflation Bulletin MMMM yyyy'. Also has supplementary data files.  
 http://www.gov.gg/rpi
+
+## Population
+Provided as part of Guernsey's electronic census system. Usually called 'Guernsey Annual Electronic Census Report yyyy'. Also has supplementary data files.    
+www.gov.gg/population
+
+## Sailings
+
+## Traffic
+Usually called 'yyyy Police Annual Report'.   
+**NOTE:** Police stats seem change group headings and groups almost yearly. Needs lots of manual work to fit back together. Also, entire sections have been known to go missing.  
+http://www.guernsey.police.uk/article/6078/Publications
+
+## Water
+Provided in the Facts & Figures boolet. Usually called 'Guernsey Facts & Figures yyyy'.   
+http://www.gov.gg/ff
+
+## Weather
+Click the year in the table to get the 'Guernsey Airport Annual Weather Report'.  
+http://www.metoffice.gov.gg/annualwxreports.html
+
+## Electricity
+Guernsey Electricity reached out to us. Will update.
