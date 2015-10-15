@@ -27,6 +27,10 @@ http://www.gov.gg/lmb
 Provided in the Facts & Figures boolet. Usually called 'Guernsey Facts & Figures yyyy'.   
 http://www.gov.gg/ff
 
+## Fire & Rescue
+Provided in the Facts & Figures boolet. Usually called 'Guernsey Facts & Figures yyyy'.   
+http://www.gov.gg/ff
+
 ## Health
 Provided to data.gg by the Guernsey Chest & Heart. 
 
@@ -38,6 +42,10 @@ http://www.gov.gg/property
 Usually called 'Inflation Bulletin MMMM yyyy'. Also has supplementary data files.  
 http://www.gov.gg/rpi
 
+## Overseas Aid
+Provided in the Facts & Figures boolet. Usually called 'Guernsey Facts & Figures yyyy'.   
+http://www.gov.gg/ff
+
 ## Population
 Provided as part of Guernsey's electronic census system. Usually called 'Guernsey Annual Electronic Census Report yyyy'. Also has supplementary data files.    
 www.gov.gg/population
@@ -45,6 +53,10 @@ www.gov.gg/population
 ## Sailings
 NOTE: All previous reports have been removed from Condors website. From 2015 onwards the report has a new format which is missing any significant detail and so we have not been updating this.  
 http://www.condorferries.co.uk/performance/punctuality-reports.aspx
+
+##  Tourism
+Provided in the Facts & Figures boolet. Usually called 'Guernsey Facts & Figures yyyy'.   
+http://www.gov.gg/ff
 
 ## Traffic
 Usually called 'yyyy Police Annual Report'.   
