@@ -7,7 +7,7 @@ http://www.gov.gg/PublicTransport
 ## Crime
 ### Guernsey
 Usually called 'yyyy Police Annual Report'   
-NOTE: Police stats seem change group headings and groups almost yearly. Needs lots of manual work to fit back together. Also, entire sections have been known to go missing.
+**NOTE:** Police stats seem change group headings and groups almost yearly. Needs lots of manual work to fit back together. Also, entire sections have been known to go missing.  
 http://www.guernsey.police.uk/article/6078/Publications
 ### Jersey
 
