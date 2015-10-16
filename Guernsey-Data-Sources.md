@@ -7,6 +7,9 @@ Usually called 'yyyy Police Annual Report'.
 **NOTE:** Police stats seem change group headings and groups almost yearly. Needs lots of manual work to fit back together. Also, entire sections have been known to go missing.  
 http://www.guernsey.police.uk/article/6078/Publications
 
+Provided in the Facts & Figures boolet. Usually called 'Guernsey Facts & Figures yyyy'.   
+http://www.gov.gg/ff
+
 ## Earnings
 Usually called 'Guernsey Annual Earnings Bulletin yyyy'.   
 http://www.gov.gg/earnings
@@ -14,6 +17,9 @@ http://www.gov.gg/earnings
 ## Education
 Seems to get a random title but will include 'Annual Report of the Education Department'.  
 http://www.education.gg/annualreport
+
+Provided in the Facts & Figures boolet. Usually called 'Guernsey Facts & Figures yyyy'.   
+http://www.gov.gg/ff
 
 ## Emissions
 Does not seem to get updated very quickly (still 2013 only in Oct-2015). Usually called 'Guernsey Annual Greenhouse Gas Bulletin yyyy'.  
@@ -33,6 +39,7 @@ http://www.gov.gg/ff
 
 ## Health
 Provided to data.gg by the Guernsey Chest & Heart.  
+
 Provided in the Facts & Figures boolet. Usually called 'Guernsey Facts & Figures yyyy'.   
 http://www.gov.gg/ff
 
@@ -73,5 +80,10 @@ http://www.gov.gg/ff
 Click the year in the table to get the 'Guernsey Airport Annual Weather Report'.  
 http://www.metoffice.gov.gg/annualwxreports.html
 
-## Electricity
-Guernsey Electricity reached out to us. Will update.
+## Energy
+Provided in the Facts & Figures boolet. Usually called 'Guernsey Facts & Figures yyyy'.   
+http://www.gov.gg/ff
+
+## Transport
+Provided in the Facts & Figures boolet. Usually called 'Guernsey Facts & Figures yyyy'.   
+http://www.gov.gg/ff
