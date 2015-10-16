@@ -32,7 +32,9 @@ Provided in the Facts & Figures boolet. Usually called 'Guernsey Facts & Figures
 http://www.gov.gg/ff
 
 ## Health
-Provided to data.gg by the Guernsey Chest & Heart. 
+Provided to data.gg by the Guernsey Chest & Heart.  
+Provided in the Facts & Figures boolet. Usually called 'Guernsey Facts & Figures yyyy'.   
+http://www.gov.gg/ff
 
 ## Houses  
 Usually called 'Guernsey Residential Property Prices Bulletin MMMM yyyy'. Also has supplementary data files.    
