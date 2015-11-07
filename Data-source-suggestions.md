@@ -7,11 +7,9 @@ Below are a suggestions for data that could be published on the site.  The follo
 * Guernsey Registry: [Statistics](http://www.guernseyregistry.com/article/6388/Register-Statistics)
 * Guernsey Water: [Annual Report](http://www.water.gg/about/resources), [Water Quality](http://www.water.gg/your-water/water-quality)
 * Guernsey Arts Commission: [Project Funding](http://www.arts.gg/index.php/supported-projects/#.VUnsxdNVhBc)
-* Condor Ferries: [Punctuality Reports](http://www.condorferries.co.uk/performance/punctuality-reports.aspx)
 * Sports: Culture and Leisure Department
 * Weather: Policy Council (Jason is investigating others)
 * Health: Policy Council (Jason is investigating others)
 * Maps: Digimap
 * Roadworks: Jason investigating
 * Fuel Prices: Policy Council are currently investigating supplying this data to us. Stand by.
-* Chest and Heart. Jason working on it. Stand by.
