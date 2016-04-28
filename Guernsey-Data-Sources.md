@@ -1,6 +1,6 @@
 ## Buses
 Usually called 'Bus Passenger Figures (MMMM yyyy)'.  
-http://www.gov.gg/PublicTransport  
+https://www.gov.gg/BusesTaxisPublicTransport
 
 ## Crime
 Usually called 'yyyy Police Annual Report'.   
