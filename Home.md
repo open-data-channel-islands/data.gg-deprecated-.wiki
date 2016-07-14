@@ -22,7 +22,8 @@ If you want to contribute to this site, please use the following guides:
 
 ## Contributors
 
-* [Jason Magee](http://jasemagee.com/) - owner & project lead
-* Kieran Senior - owner
+* [Jason Magee](http://jasemagee.com/) - founder & project lead
+* Kieran Senior - founder
 * [Adrian Ritchie](https://twitter.com/gringod) - contributor
-* [Alex Cassells](https://twitter.com/alexcassells) - contibutor
+* [Alex Cassells](https://twitter.com/alexcassells) - contributor
+* [Alex Bush](https://twitter.com/alextbush) -  contributor
