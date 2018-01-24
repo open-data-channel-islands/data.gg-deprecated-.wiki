@@ -87,3 +87,7 @@ http://www.gov.gg/ff
 ## Transport
 Provided in the Facts & Figures boolet. Usually called 'Guernsey Facts & Figures yyyy'.   
 http://www.gov.gg/ff
+
+## Tides 
+Provided on States of Guernsey website.  No copyright indicated on the page, therefore covered by the main website copyright and acceptable use terms.
+https://gov.gg/article/120289/Tides
